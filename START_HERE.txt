@@ -1,0 +1,21 @@
+BIG JACK INSTITUTE | Chromebook guide
+
+1. Extract this folder. In Chrome press Ctrl + O and open BigJack_Institute_Demo.html. All images, lessons and notes are included.
+2. Choose Form 1, Physics, then Moment of a force. Choose Lesson to try the quiz or Study notes to read the PDF.
+3. Open Admin dashboard and choose Add material. Select School and a form, then choose the subject using the same spelling as the subject list. Select All forms for shared notes. Choose Add video to attach a video link. Local PDF uploads are limited to 1 MB each. Use an HTTPS link for larger files.
+4. Site updates changes the homepage announcement and contact details. Websites changes the useful links. Export catalogue saves a JSON snapshot without demo profiles.
+5. Use only sample data. This is an unpublished front-end prototype. Anyone with the file can open Admin. Logins and paid access are simulations. Changes stay in this browser when storage is available. Clearing storage can erase them. Do not use private or paid content.
+
+EDITING THE CODE
+Open source/index.html in Chrome to see changes made to the source files. Keep the source folder together. The standalone demo is a separate snapshot.
+index.html     Page structure and file loading
+style.css      Colours, spacing and responsive layout
+home.js        Welcome slides, levels, subjects and useful websites
+subjects.js    The six form lists supplied in the plan
+catalog.js     Starter lessons and quiz answers
+notes.js       Six embedded PDFs
+app.js         Navigation, search, profiles, editor and PDF reader
+logo.png       Institute logo from the supplied PDF
+atom.gif       Supplied animation
+
+No installation or hosting required. External websites and videos require internet access.
